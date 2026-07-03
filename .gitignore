@@ -1,0 +1,7 @@
+venv/
+.env
+data/*.db
+data/screenshots/*
+output/*.md
+__pycache__/
+*.pyc
